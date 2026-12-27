@@ -196,7 +196,7 @@ section:nth-child(even) { background: var(--bg-2); }
   display: flex;
   gap: 0.25rem;
 }
-.logo-img {
+.nav-logo .logo-img {
   width: 40px;
   height: 40px;
   border-radius: 50%;
