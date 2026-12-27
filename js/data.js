@@ -22,7 +22,7 @@ const PORTFOLIO_DATA = {
   social: [
     {
       label: "GitHub",
-      url: "https://github.com/m-ayan-ahmed290/",
+      url: "https://github.com/ayan-ahmed-sh/",
       icon: "github",
     },
     {
@@ -35,7 +35,7 @@ const PORTFOLIO_DATA = {
   /* ── About Me ────────────────────────────────────────────── */
   about: {
     paragraphs: [
-      "I'm a third-year Bachelor's student in Financial Technology, passionate about the intersection of software systems and modern finance. I enjoy building things that solve real problems — whether that's modelling financial data or designing clean database schemas.",
+      "I'm a third-year Bachelor's student in Financial Technology, passionate about the intersection of software systems and modern finance. I enjoy building things that solve real problems; whether that's modelling financial data or designing clean database schemas.",
       "My coursework has taken me from object-oriented programming in C++ to relational database design, giving me a solid foundation in both the engineering and analytical sides of FinTech.",
       "I'm actively looking for internship opportunities where I can apply these skills in a real-world setting. Outside of studying, I enjoy reading about markets, behavioural economics, and the future of digital payments.",
     ],
@@ -164,6 +164,14 @@ const PORTFOLIO_DATA = {
       period: "2024 - Present",
       description:
         "Third-year undergraduate studying the convergence of finance, technology, and data. Core modules include Object-Oriented Programming, Database Systems, Financial Mathematics, Microeconomics, and Digital Banking.",
+    },
+    {
+      type: "certification",
+      role: "IBM Data Analyst Professional Certificate",
+      org: "IBM · Coursera",
+      period: "2026",
+      description:
+        "Comprehensive program covering end-to-end data analysis workflows. Hands-on experience with Python (Pandas, NumPy), SQL, Excel, data wrangling, visualization, and interactive dashboard creation.",
     },
     {
       type: "education",
