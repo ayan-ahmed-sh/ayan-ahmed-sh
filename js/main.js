@@ -32,7 +32,10 @@ function renderNav() {
   const nav = document.getElementById("navbar");
   nav.innerHTML = `
     <div class="nav-inner container">
-      <a class="nav-logo" href="#hero">${personal.name.split(" ")[0]}<span>.</span></a>
+      <a class="nav-logo" href="#hero">
+        <img src="assets/avatar.jpg" alt="M. Ayan Ahmed" class="logo-img">
+        ${personal.name}<span>.</span>
+      </a>
       <ul class="nav-links" id="navLinks">
         ${["About", "Skills", "Projects", "Experience", "Contact"]
           .map(
